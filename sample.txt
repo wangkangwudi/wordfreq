@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+The dog was not lazy after all, and the fox ran across the field.
+A simple sample text used to demonstrate the wordfreq command-line tool.

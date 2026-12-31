@@ -1,0 +1,3 @@
+# wordfreq has no third-party runtime or test dependencies.
+# It runs on the Python 3 standard library only (argparse, collections, re,
+# sys, typing, unittest). No pip install step is required.
